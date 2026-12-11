@@ -11,7 +11,6 @@ import flyingSpinnerBallImg from './assets/images/flying_spinner_ball_1784529305
 import greenAppleSquishyImg from './assets/images/cheongsagwa_wakppuball_1784795207533.jpg';
 import dubaiChewyCookieImg from './assets/images/dubai_chewy_cookie_1784981147819.jpg';
 import monsterPrivacyGlassImg from './assets/images/monster_privacy_glass_1785091944927.jpg';
-import koreanHoneyWatermelonImg from './assets/images/korean_honey_watermelon_1785310075611.jpg';
 import cartoonBeamProjectorImg from './assets/images/cartoon_beam_projector_1785391487368.jpg';
 
 export const DEFAULT_PRODUCTS: Product[] = [
@@ -34,7 +33,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'benq_monitor',
-    title: '01 벤큐 프리미엄 모니터',
+    title: '벤큐 프리미엄 모니터',
     category: 'digital',
     originalPrice: 199000,
     salePrice: 159000,
@@ -50,7 +49,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'alubar_powerstrip',
-    title: '02 알루바프로 멀티탭\n(성능)',
+    title: '알루바프로 멀티탭\n(성능)',
     category: 'digital',
     originalPrice: 45000,
     salePrice: 35900,
@@ -67,7 +66,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'jalpullineun_tissue',
-    title: '03 잘풀리는집 3겹 화장지',
+    title: '잘풀리는집 3겹 화장지',
     category: 'food',
     originalPrice: 28900,
     salePrice: 22900,
@@ -82,24 +81,8 @@ export const DEFAULT_PRODUCTS: Product[] = [
     section: 'celeb'
   },
   {
-    id: 'honey_watermelon',
-    title: '07 고당도 씨없는 꿀 수박',
-    category: 'food',
-    originalPrice: 36500,
-    salePrice: 21900,
-    discountRate: 40,
-    coupangUrl: 'https://link.coupang.com/a/fNN4oXskV2',
-    imageUrl: koreanHoneyWatermelonImg,
-    description: '산지직송 당도선별 명품 꿀수박! 비파괴 당도 측정으로 11 Brix 이상의 아삭하고 당도 높은 프리미엄 수박만을 엄선했습니다. 시원하고 풍부한 과즙과 달콤함으로 온 가족 여름 디저트로 추천드립니다.',
-    isRocket: true,
-    isBest: true,
-    tags: ['수박', '꿀수박', '당도선별', '신선과일', '제철과일', '여름과일'],
-    createdAt: '2026-07-29T12:00:00Z',
-    section: 'popular'
-  },
-  {
     id: 'green_apple_squishy',
-    title: '06 상큼톡톡 청사과 왁뿌볼',
+    title: '상큼톡톡 청사과 왁뿌볼',
     category: 'other',
     originalPrice: 15900,
     salePrice: 9900,
@@ -115,7 +98,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'dubai_chewy_cookie',
-    title: '05 신세계 두바이 쫀득 쿠키',
+    title: '신세계 두바이 쫀득 쿠키',
     category: 'food',
     originalPrice: 20800,
     salePrice: 13900,
@@ -131,7 +114,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'flying_spinner_ball',
-    title: '04 우주비행 플라잉 스피너볼',
+    title: '우주비행 플라잉 스피너볼',
     category: 'other',
     originalPrice: 26800,
     salePrice: 19800,
@@ -147,7 +130,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
   },
   {
     id: 'cartoon_beam_projector',
-    title: '08 귀여운 만화 빔 프로젝터',
+    title: '귀여운 만화 빔 프로젝터',
     category: 'digital',
     originalPrice: 22000,
     salePrice: 12900,
@@ -159,6 +142,22 @@ export const DEFAULT_PRODUCTS: Product[] = [
     isBest: false,
     tags: ['빔프로젝터', '만화빔프로젝터', '피카츄', '자동차도어등', 'LED프로젝터', '차량용품'],
     createdAt: '2026-07-29T23:05:00Z',
+    section: 'popular'
+  },
+  {
+    id: 'chiikawa_bag_keyring',
+    title: '먼작귀 가방 키링',
+    category: 'other',
+    originalPrice: 15900,
+    salePrice: 9900,
+    discountRate: 38,
+    coupangUrl: 'https://link.coupang.com/a/joTOYy8RwG',
+    imageUrl: '/assets/aistudio/image_ac2b1cdc.png',
+    description: '가방이나 파우치에 달기 좋은 귀여운 먼작귀 봉제 인형 가방 키링! 보들보들한 촉감과 사랑스러운 캐릭터 디자인으로 데일리 백 포인트 아이템이나 선물용으로 추천드립니다.',
+    isRocket: true,
+    isBest: false,
+    tags: ['먼작귀', '치이카와', '가방키링', '인형키링', '키링', '가방고리'],
+    createdAt: '2026-12-11T08:50:00Z',
     section: 'popular'
   }
 ];
